@@ -1,0 +1,34 @@
+go-arxml
+Copyright (c) go-arxml contributors
+
+This product includes software licensed under the terms in LICENSE.
+
+--------------------------------------------------------------------
+AUTOSAR disclaimer & attribution
+
+AUTOSAR schemas, metamodel documentation and terminology are (c)
+AUTOSAR. The embedded ARTop-compatible metamodel under artop/metamodel
+is GENERATED from publicly released AUTOSAR artifacts
+(AUTOSAR_MMOD_XMLSchema / "Meta Model-generated XML Schema") and does
+not include any AUTOSAR-member-confidential ARTop artifacts.
+
+AUTOSAR disclaimer (verbatim from AUTOSAR releases):
+
+  This work (specification and/or software implementation) and the
+  material contained in it, as released by AUTOSAR, is for the purpose
+  of information only. AUTOSAR and the companies that have contributed
+  to it shall not be liable for any use of the work.
+
+  The material contained in this work is protected by copyright and
+  other types of intellectual property rights. The commercial
+  exploitation of the material contained in this work requires a
+  license to such intellectual property rights.
+
+ARTop is an AUTOSAR tool platform; its metamodel is defined by ARTop.
+go-arxml produces an ARTop-compatible Ecore metamodel but is NOT
+affiliated with, endorsed by, or distributed by AUTOSAR or the ARTop
+community. AUTOSAR member organizations may replace the generated
+metamodel with the official ARTop `AUTOSAR.ecore` /
+`AUTOSAR.metamodelNNN` artifact.
+See https://www.autosar.org for AUTOSAR license terms.
+
